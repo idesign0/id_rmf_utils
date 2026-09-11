@@ -21,6 +21,7 @@
 #include <stdexcept>
 #include <limits>
 #include <type_traits>
+#include <string>  // std::to_string (libc++ does not pull it transitively)
 
 namespace rmf_utils {
 
